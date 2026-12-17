@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | SIM Kos &amp; Kontrakan</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+  <link rel="stylesheet" href="../plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="../plugins/datatables-bs4/css/dataTables.bootstrap4.min.css">
+  <link rel="stylesheet" href="../plugins/datatables-responsive/css/responsive.bootstrap4.min.css">
+  <link rel="stylesheet" href="../plugins/datatables-buttons/css/buttons.bootstrap4.min.css">
+  <link rel="stylesheet" href="../plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+  <link rel="stylesheet" href="../dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="../css/kos.css">
+  <script src="../js/app.js"></script>
+</head>
+<body class="hold-transition sidebar-mini layout-fixed" data-page="dashboard">
+<div class="wrapper">
+  <div class="content-wrapper">
+    <div class="content-header">
+      <div class="container-fluid">
+        <div class="row mb-2">
+          <div class="col-sm-6"><h1 class="m-0">Dashboard</h1></div>
+          <div class="col-sm-6">
+            <ol class="breadcrumb float-sm-right">
+              <li class="breadcrumb-item"><a href="dashboard.html">Home</a></li>
+              <li class="breadcrumb-item active">Dashboard</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="content">
+      <div class="container-fluid">
+        <div class="row" id="kotakStat"></div>
+        <div class="row">
+          <section class="col-lg-7">
+            <div class="card">
+              <div class="card-header"><h3 class="card-title"><i class="fas fa-chart-bar mr-1"></i> Pemasukan 6 Bulan Terakhir</h3></div>
+              <div class="card-body"><canvas id="chartPemasukan" style="min-height:250px;height:250px;max-height:250px;width:100%"></canvas></div>
+            </div>
+          </section>
+          <section class="col-lg-5">
+            <div class="card">
+              <div class="card-header"><h3 class="card-title"><i class="fas fa-chart-pie mr-1"></i> Status Unit</h3></div>
+              <div class="card-body"><canvas id="chartUnit" style="min-height:250px;height:250px;max-height:250px;width:100%"></canvas></div>
+            </div>
+          </section>
+        </div>
+        <div class="row">
+          <section class="col-lg-6">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title"><i class="fas fa-exclamation-triangle mr-1 text-warning"></i> Belum Bayar <span id="periodeIni"></span></h3>
+                <div class="card-tools"><a href="pembayaran.html" class="btn btn-sm btn-primary">Catat Pembayaran</a></div>
+              </div>
+              <div class="card-body p-0">
+                <table class="table table-sm table-striped mb-0">
+                  <thead><tr><th>Penghuni</th><th>Unit</th><th>Tagihan</th><th>No HP</th></tr></thead>
+                  <tbody id="tbTunggakan"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+          <section class="col-lg-6">
+            <div class="card">
+              <div class="card-header"><h3 class="card-title"><i class="fas fa-receipt mr-1 text-success"></i> Pembayaran Terbaru</h3></div>
+              <div class="card-body p-0">
+                <table class="table table-sm table-striped mb-0">
+                  <thead><tr><th>Tanggal</th><th>Penghuni</th><th>Periode</th><th class="text-right">Jumlah</th></tr></thead>
+                  <tbody id="tbTerbaru"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="row">
+          <section class="col-12">
+            <div class="card">
+              <div class="card-header">
+                <h3 class="card-title"><i class="fas fa-inbox mr-1 text-info"></i> Pengajuan Sewa dari User</h3>
+                <div class="card-tools"><span class="badge badge-info" id="jmlPengajuanPending">0 menunggu</span></div>
+              </div>
+              <div class="card-body p-0 table-responsive">
+                <table class="table table-sm table-striped mb-0">
+                  <thead><tr><th>Tanggal</th><th>Calon Penghuni</th><th>Unit</th><th>Rencana Masuk</th><th>Durasi</th><th>Status</th><th class="text-right">Aksi</th></tr></thead>
+                  <tbody id="tbPengajuan"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+<script src="../plugins/jquery/jquery.min.js"></script>
+<script src="../plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../plugins/chart.js/Chart.min.js"></script>
+<script src="../plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+<script src="../dist/js/adminlte.min.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

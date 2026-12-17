@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id" data-login>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buat Akun Baru | KosKita</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=fallback">
+  <link rel="stylesheet" href="../plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="../css/kos.css">
+  <script src="../js/app.js"></script>
+</head>
+<body class="kos-auth-page">
+<main class="kos-auth-shell">
+  <a class="kos-brand kos-auth-brand" href="index.html">
+    <span class="kos-brand-icon"><i class="fas fa-house-user"></i></span>
+    Kos<span>Kita</span>
+  </a>
+  <section class="kos-auth-card">
+    <a class="kos-auth-back" href="index.html"><i class="fas fa-arrow-left"></i> Kembali ke beranda</a>
+    <span class="kos-auth-icon"><i class="fas fa-user-plus"></i></span>
+    <h1>Buat akun baru</h1>
+    <p class="kos-auth-intro">Daftar gratis agar bisa login, memilih kamar kos, atau mengelola properti Anda.</p>
+
+    <div class="kos-alert kos-alert-danger d-none" id="pesan" role="alert"></div>
+
+    <form id="formDaftar" novalidate>
+      <label>Jenis Akun</label>
+      <div class="kos-role-group" id="roleGroup">
+        <button type="button" class="kos-role-btn active" data-role="User">
+          <strong><i class="fas fa-user"></i> User / Penghuni</strong>
+          <small>Cari unit &amp; ajukan sewa</small>
+        </button>
+        <button type="button" class="kos-role-btn" data-role="Pemilik">
+          <strong><i class="fas fa-building"></i> Pemilik Kos</strong>
+          <small>Kelola kamar &amp; tagihan</small>
+        </button>
+      </div>
+      <input type="hidden" id="level" value="User">
+
+      <label for="nama">Nama lengkap</label>
+      <input type="text" id="nama" class="kos-auth-input" placeholder="Contoh: Raka Pratama" autocomplete="name" maxlength="100" required autofocus>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" class="kos-auth-input" placeholder="nama@email.com" autocomplete="email" maxlength="254" required>
+
+      <div class="kos-form-row">
+        <div>
+          <label for="noHp">No. HP / WhatsApp</label>
+          <input type="tel" id="noHp" class="kos-auth-input" placeholder="081234567890" autocomplete="tel" maxlength="15" required>
+        </div>
+        <div>
+          <label for="pekerjaan">Pekerjaan / Status</label>
+          <input type="text" id="pekerjaan" class="kos-auth-input" placeholder="Mahasiswa / Karyawan" maxlength="60">
+        </div>
+      </div>
+
+      <label for="passwd">Password</label>
+      <div class="kos-pw-wrap">
+        <input type="password" id="passwd" class="kos-auth-input" placeholder="Minimal 6 karakter" autocomplete="new-password" minlength="6" required>
+        <button type="button" class="kos-pw-toggle" data-target="passwd" aria-label="Tampilkan password"><i class="fas fa-eye"></i></button>
+      </div>
+      <div class="kos-strength" id="pwStrength">
+        <div class="kos-strength-track"><div class="kos-strength-bar" id="pwStrengthBar"></div></div>
+        <span id="pwStrengthText">Gunakan minimal 6 karakter</span>
+      </div>
+
+      <label for="konfirmasi">Konfirmasi password</label>
+      <div class="kos-pw-wrap">
+        <input type="password" id="konfirmasi" class="kos-auth-input" placeholder="Ulangi password" autocomplete="new-password" minlength="6" required>
+        <button type="button" class="kos-pw-toggle" data-target="konfirmasi" aria-label="Tampilkan konfirmasi password"><i class="fas fa-eye"></i></button>
+      </div>
+
+      <button type="submit" class="kos-button kos-auth-submit">Buat Akun Sekarang <i class="fas fa-arrow-right"></i></button>
+    </form>
+
+    <p class="kos-auth-switch">Sudah punya akun? <a href="login.html" id="linkToLogin">Masuk di sini</a></p>
+  </section>
+  <p class="kos-auth-caption">Data akun tersimpan di browser Anda untuk akses portal KosKita.</p>
+</main>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var unitId = params.get('unit');
+  var existingUser = KOS.Auth.user();
+  if (existingUser) {
+    location.replace(unitId && existingUser.level === 'User' ? 'portal.html?unit=' + encodeURIComponent(unitId) : KOS.Auth.homeUrl(existingUser));
+    return;
+  }
+
+  if (unitId) {
+    document.getElementById('linkToLogin').href = 'login.html?unit=' + encodeURIComponent(unitId);
+  }
+
+  document.getElementById('roleGroup').addEventListener('click', function (e) {
+    var btn = e.target.closest('.kos-role-btn');
+    if (!btn) return;
+    document.querySelectorAll('#roleGroup .kos-role-btn').forEach(function (b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    document.getElementById('level').value = btn.getAttribute('data-role');
+  });
+
+  document.querySelectorAll('.kos-pw-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var input = document.getElementById(btn.getAttribute('data-target'));
+      var isPw = input.type === 'password';
+      input.type = isPw ? 'text' : 'password';
+      btn.querySelector('i').className = isPw ? 'fas fa-eye-slash' : 'fas fa-eye';
+    });
+  });
+
+  document.getElementById('passwd').addEventListener('input', function () {
+    var val = this.value;
+    var bar = document.getElementById('pwStrengthBar');
+    var txt = document.getElementById('pwStrengthText');
+    var score = 0;
+    if (val.length >= 6) score++;
+    if (val.length >= 9) score++;
+    if (/[A-Za-z]/.test(val) && /\d/.test(val)) score++;
+    if (/[^A-Za-z0-9]/.test(val)) score++;
+
+    if (!val) {
+      bar.style.width = '0%';
+      txt.textContent = 'Gunakan minimal 6 karakter';
+    } else if (val.length < 6) {
+      bar.style.width = '25%';
+      bar.style.background = '#dc2626';
+      txt.textContent = 'Terlalu pendek (minimal 6 karakter)';
+    } else if (score <= 2) {
+      bar.style.width = '55%';
+      bar.style.background = '#d97706';
+      txt.textContent = 'Kekuatan password: Cukup';
+    } else {
+      bar.style.width = '100%';
+      bar.style.background = '#16a34a';
+      txt.textContent = 'Kekuatan password: Kuat';
+    }
+  });
+
+  document.getElementById('formDaftar').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var pesan = document.getElementById('pesan');
+    pesan.classList.add('d-none');
+
+    var noHp = document.getElementById('noHp').value.trim();
+    if (!noHp) {
+      pesan.textContent = 'No HP / WhatsApp wajib diisi.';
+      pesan.classList.remove('d-none');
+      return;
+    }
+
+    var email = document.getElementById('email').value.trim().toLowerCase();
+    var hasil = KOS.Auth.register({
+      nama: document.getElementById('nama').value,
+      email: email,
+      noHp: noHp,
+      pekerjaan: document.getElementById('pekerjaan').value,
+      password: document.getElementById('passwd').value,
+      confirmPassword: document.getElementById('konfirmasi').value,
+      level: document.getElementById('level').value,
+      autoLogin: false
+    });
+
+    if (hasil.ok) {
+      var nextUrl = 'login.html?registered=1&email=' + encodeURIComponent(email);
+      if (unitId) nextUrl += '&unit=' + encodeURIComponent(unitId);
+      location.href = nextUrl;
+      return;
+    }
+
+    pesan.textContent = hasil.message;
+    pesan.classList.remove('d-none');
+  });
+})();
+</script>
+</body>
+</html>

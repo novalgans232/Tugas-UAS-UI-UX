@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id" data-login>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk | KosKita</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=fallback">
+  <link rel="stylesheet" href="../plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="../css/kos.css">
+  <link rel="stylesheet" href="../css/kos-auth-glass.css">
+  <script src="../js/app.js"></script>
+</head>
+<body class="kos-auth-page kos-auth-glass">
+<main class="glass-shell">
+  <section class="glass-card" aria-label="Form masuk akun">
+    <div class="glass-top">
+      <a class="glass-logo-circle" href="index.html" title="KosKita" aria-label="Beranda KosKita">
+        <i class="fas fa-house-user"></i>
+      </a>
+      <a class="glass-pill-link" href="index.html">
+        <i class="fas fa-arrow-left"></i> Beranda
+      </a>
+    </div>
+
+    <div class="glass-eyebrow">
+      <strong>KosKita</strong>
+      <span>Portal &amp; Pengelola</span>
+    </div>
+    <h1>Masuk Akun</h1>
+    <p class="glass-subtitle">Masuk untuk melihat &amp; menyewa unit, atau kelola dashboard pengelola.</p>
+
+    <div class="kos-alert kos-alert-success d-none" id="pesanSukses" role="status"></div>
+    <div class="kos-alert kos-alert-danger d-none" id="pesan" role="alert"></div>
+
+    <form id="formLogin">
+      <div class="glass-field">
+        <label for="email">Email</label>
+        <input type="email" id="email" class="kos-auth-input" placeholder="nama@email.com" autocomplete="email" required autofocus>
+      </div>
+
+      <div class="glass-field">
+        <label for="passwd">Password</label>
+        <div class="kos-pw-wrap">
+          <input type="password" id="passwd" class="kos-auth-input" placeholder="Masukkan password" autocomplete="current-password" required>
+          <button type="button" class="kos-pw-toggle" data-target="passwd" aria-label="Tampilkan password"><i class="fas fa-eye"></i></button>
+        </div>
+      </div>
+
+      <div class="glass-tags" aria-label="Akun demo cepat">
+        <button type="button" class="kos-demo-pill" data-email="admin@kos.com" data-pass="admin123">Demo Admin</button>
+        <button type="button" class="kos-demo-pill" data-email="pemilik@kos.com" data-pass="pemilik123">Demo Pemilik</button>
+      </div>
+
+      <div class="glass-divider"></div>
+
+      <div class="glass-footer">
+        <div class="glass-meta">
+          <span>Belum punya akun?</span>
+          <a href="register.html" id="linkToRegister">Buat akun baru</a>
+        </div>
+        <button type="submit" class="glass-submit">Masuk <i class="fas fa-arrow-right"></i></button>
+      </div>
+    </form>
+  </section>
+  <p class="kos-auth-caption">Kelola dan cari hunian kos dengan cara yang lebih sederhana.</p>
+</main>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var unitId = params.get('unit');
+  var existingUser = KOS.Auth.user();
+  if (existingUser) {
+    location.replace(existingUser.level === 'User' ? KOS.userDashboardUrl(unitId) : KOS.Auth.homeUrl(existingUser));
+    return;
+  }
+
+  if (unitId) {
+    document.getElementById('linkToRegister').href = 'register.html?unit=' + encodeURIComponent(unitId);
+  }
+
+  if (params.get('registered') === '1') {
+    var sukses = document.getElementById('pesanSukses');
+    sukses.innerHTML = '<i class="fas fa-check-circle"></i> Akun berhasil dibuat! Silakan masukkan password Anda untuk login.';
+    sukses.classList.remove('d-none');
+  }
+
+  var preEmail = params.get('email');
+  if (preEmail) {
+    document.getElementById('email').value = preEmail;
+    document.getElementById('passwd').focus();
+  }
+
+  document.querySelectorAll('.kos-pw-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var input = document.getElementById(btn.getAttribute('data-target'));
+      var isPw = input.type === 'password';
+      input.type = isPw ? 'text' : 'password';
+      btn.querySelector('i').className = isPw ? 'fas fa-eye-slash' : 'fas fa-eye';
+    });
+  });
+
+  document.querySelectorAll('.kos-demo-pill').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.getElementById('email').value = btn.getAttribute('data-email');
+      document.getElementById('passwd').value = btn.getAttribute('data-pass');
+    });
+  });
+
+  document.getElementById('formLogin').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var p = document.getElementById('pesan');
+    p.classList.add('d-none');
+
+    if (KOS.Auth.login(document.getElementById('email').value, document.getElementById('passwd').value)) {
+      var u = KOS.Auth.user();
+      if (u && u.level === 'User') {
+        // User diarahkan ke dashboard (beranda) dulu, lalu lanjut ke Portal Saya
+        location.href = KOS.userDashboardUrl(unitId, true);
+      } else {
+        location.href = KOS.Auth.homeUrl(u);
+      }
+    } else {
+      p.textContent = 'Email atau password salah. Pastikan Anda sudah membuat akun terlebih dahulu.';
+      p.classList.remove('d-none');
+    }
+  });
+})();
+</script>
+</body>
+</html>

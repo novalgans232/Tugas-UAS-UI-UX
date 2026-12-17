@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+<defs>
+  <linearGradient id="portalHero" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#1B4D42"/>
+    <stop offset="100%" stop-color="#2D7C64"/>
+  </linearGradient>
+</defs>
+  <rect width="1440" height="900" fill="#F5F8F5"/>
+  <g id="Public Topbar">
+  <rect x="0" y="0" width="1440" height="72" fill="#FFFFFF" fill-opacity="0.96"/>
+  <line x1="0" y1="72" x2="1440" y2="72" stroke="#EDF1EE" stroke-width="1"/>
+  <g id="Brand Logo">
+  <rect x="158" y="18" width="36" height="36" fill="#32886E" rx="10"/>
+  <g transform="translate(167,27) scale(0.7500)">
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" fill="#FFFFFF"/>
+  </g>
+  <text x="204" y="43" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#193B35">Kos<tspan fill="#3A9477">Kita</tspan></text>
+  </g>
+  <g transform="translate(928,28) scale(0.6250)">
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" fill="#536660"/>
+  </g>
+  <text x="948" y="41" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#536660" text-anchor="start">Beranda</text>
+  <rect x="1024" y="18" width="174" height="36" fill="#F6FAF7" rx="18" stroke="#DFEAE3" stroke-width="1"/>
+  <circle cx="1044" cy="36" r="13" fill="#32886E"/>
+  <text x="1044" y="40" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">R</text>
+  <text x="1064" y="40" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1E3D35" text-anchor="start">Raka Pratama</text>
+  <rect x="1152" y="24" width="42" height="24" fill="#DCF5E6" rx="12"/>
+  <text x="1173.0" y="40" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#166534" text-anchor="middle">User</text>
+  <rect x="1208" y="17" width="94" height="38" fill="#F3F7F4" rx="9"/>
+  <text x="1255.0" y="41.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#5B6D67" text-anchor="middle">Keluar</text>
+  </g>
+  <g id="Portal Hero">
+  <rect x="158" y="100" width="1124" height="120" fill="url(#portalHero)" rx="16"/>
+  <text x="186" y="134" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" fill-opacity="0.85">PORTAL PENGHUNI &amp; PENCARI KOS</text>
+  <text x="186" y="168" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" text-anchor="start">Halo, Raka Pratama!</text>
+  <text x="186" y="194" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF" text-anchor="start" fill-opacity="0.86">raka@email.com • 081234567890 • Mahasiswa</text>
+  </g>
+  <g id="Portal Stats">
+  <rect x="158" y="244" width="269" height="92" fill="#FFFFFF" rx="14" stroke="#E4EDE6" stroke-width="1"/>
+  <text x="178" y="272" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#6D7D77" text-anchor="start">UNIT TERSEDIA</text>
+  <text x="178" y="308" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#173A32" text-anchor="start">2 Unit</text>
+  <rect x="443" y="244" width="269" height="92" fill="#FFFFFF" rx="14" stroke="#E4EDE6" stroke-width="1"/>
+  <text x="463" y="272" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#6D7D77" text-anchor="start">PENGAJUAN SEWA SAYA</text>
+  <text x="463" y="308" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#173A32" text-anchor="start">1</text>
+  <rect x="728" y="244" width="269" height="92" fill="#FFFFFF" rx="14" stroke="#E4EDE6" stroke-width="1"/>
+  <text x="748" y="272" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#6D7D77" text-anchor="start">STATUS HUNIAN</text>
+  <text x="748" y="308" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#173A32" text-anchor="start">Belum Menyewa</text>
+  <rect x="1013" y="244" width="269" height="92" fill="#FFFFFF" rx="14" stroke="#E4EDE6" stroke-width="1"/>
+  <text x="1033" y="272" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#6D7D77" text-anchor="start">TOTAL PEMBAYARAN TERCATAT</text>
+  <text x="1033" y="308" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#173A32" text-anchor="start">Rp 0</text>
+  </g>
+  <g id="Portal Tabs">
+  <rect x="158" y="360" width="224" height="40" fill="#32886E" rx="10" stroke="#32886E" stroke-width="1"/>
+  <g transform="translate(172,372) scale(0.6250)">
+    <rect x="5" y="3" width="12" height="18" rx="1.5" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="14" cy="12" r="1.2" fill="#FFFFFF"/>
+    <path d="M3 21h18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="194" y="385" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Katalog &amp; Ajukan Sewa</text>
+  <rect x="390" y="360" width="232" height="40" fill="#FFFFFF" rx="10" stroke="#DBE6DF" stroke-width="1"/>
+  <g transform="translate(404,372) scale(0.6250)">
+    <path d="M8 6h12M8 12h12M8 18h12M4 6h.5M4 12h.5M4 18h.5" stroke="#4B615A" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="426" y="385" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#4B615A" text-anchor="start">Pengajuan &amp; Pembayaran</text>
+  <rect x="630" y="360" width="184" height="40" fill="#FFFFFF" rx="10" stroke="#DBE6DF" stroke-width="1"/>
+  <g transform="translate(644,372) scale(0.6250)">
+    <circle cx="12" cy="12" r="3.2" stroke="#4B615A" stroke-width="2"/>
+    <path d="M12 3v2.2M12 18.8V21M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M3 12h2.2M18.8 12H21M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" stroke="#4B615A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="666" y="385" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#4B615A" text-anchor="start">Profil &amp; Password</text>
+  </g>
+  <rect x="0" y="0" width="1440" height="900" fill="#0F221D" fill-opacity="0.55"/>
+  <g id="Modal Ajukan Sewa">
+  <rect x="450" y="134" width="540" height="620" fill="#0F221D" rx="16" fill-opacity="0.25"/>
+  <rect x="450" y="120" width="540" height="620" fill="#FFFFFF" rx="16"/>
+  <text x="474" y="158" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19" font-weight="800" fill="#173A32" text-anchor="start">Ajukan Sewa Unit</text>
+  <rect x="936" y="134" width="32" height="32" fill="#F2F6F3" rx="8"/>
+  <g transform="translate(944,142) scale(0.6667)">
+    <path d="M6 6l12 12M18 6L6 18" stroke="#465B54" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <line x1="450" y1="180" x2="990" y2="180" stroke="#EBF0EC" stroke-width="1"/>
+  <rect x="474" y="200" width="492" height="84" fill="#F4FAF6" rx="10" stroke="#DFECE4" stroke-width="1"/>
+  <text x="490" y="224" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15.5" font-weight="800" fill="#173A32" text-anchor="start">Kamar B1 • Kamar Kos</text>
+  <text x="490" y="248" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14.5" font-weight="800" fill="#2B7D65" text-anchor="start">Rp 1.000.000 / bulan</text>
+  <text x="490" y="269" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#5F706A" text-anchor="start">AC, WiFi, kasur, KM dalam, water heater</text>
+  <text x="474" y="314" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">No. KTP (16 digit)</text>
+  <rect x="474" y="323" width="492" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="488" y="350" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">3174010101900001</text>
+  <text x="474" y="392" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Rencana Tanggal Masuk</text>
+  <rect x="474" y="401" width="240" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="488" y="428" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">2026-12-20</text>
+  <g transform="translate(684,414) scale(0.6667)">
+    <rect x="3" y="5" width="18" height="16" rx="2" stroke="#6D7D77" stroke-width="2"/>
+    <path d="M3 10h18M8 3v4M16 3v4" stroke="#6D7D77" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="726" y="392" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Perkiraan Durasi Sewa</text>
+  <rect x="726" y="401" width="240" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="740" y="428" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">6 Bulan</text>
+  <g transform="translate(936,414) scale(0.6667)">
+    <path d="M6 9l6 6 6-6" stroke="#6D7D77" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="474" y="470" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Catatan Tambahan (opsional)</text>
+  <rect x="474" y="479" width="492" height="74" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="488" y="505" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="400" fill="#6D7D77" text-anchor="start">Ingin survei kamar terlebih dahulu pukul 16.00</text>
+  <line x1="450" y1="666" x2="990" y2="666" stroke="#EBF0EC" stroke-width="1"/>
+  <rect x="706" y="684" width="88" height="40" fill="#F3F7F4" rx="9"/>
+  <text x="750.0" y="709.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#5B6D67" text-anchor="middle">Batal</text>
+  <rect x="804" y="684" width="162" height="40" fill="#32886E" rx="9"/>
+  <text x="875.0" y="709.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Kirim Pengajuan</text>
+  <g transform="translate(940.0,697.0) scale(0.5833)">
+    <path d="M21 3L10 14M21 3l-7 18-4-7-7-4 18-7z" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

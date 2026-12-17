@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id" data-public>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Temukan kamar kos dan rumah kontrakan yang nyaman. Daftar akun, masuk ke portal user, dan ajukan sewa dengan mudah.">
+  <title>KosKita | Hunian Kos &amp; Kontrakan Nyaman</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=fallback">
+  <link rel="stylesheet" href="../plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="../css/kos.css">
+  <link rel="stylesheet" href="../css/kos-eco.css">
+  <script src="../js/app.js"></script>
+</head>
+<body class="kos-public kos-eco">
+  <div class="kos-topbar-wrap">
+    <header class="kos-topbar">
+      <a class="kos-brand" href="index.html">
+        <span class="kos-brand-icon"><i class="fas fa-house-user"></i></span>
+        Kos<span>Kita</span>
+      </a>
+      <nav class="kos-nav" aria-label="Navigasi utama">
+        <a href="#unit">Unit Tersedia</a>
+        <a href="#fitur">Keunggulan</a>
+        <a href="#cara-kerja">Cara Sewa</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="kos-nav-actions">
+        <a class="eco-nav-search" href="#unit" aria-label="Cari unit"><i class="fas fa-search"></i></a>
+        <span class="eco-nav-divider"></span>
+        <a class="kos-login-link" href="login.html" id="linkMasuk">Masuk</a>
+        <a class="kos-button kos-button-small" href="register.html" id="linkDaftar"><i class="fas fa-lock"></i> Daftar Akun</a>
+        <span class="kos-user-chip d-none" id="userChip">
+          <span class="kos-user-avatar" id="userInitial">U</span>
+          <span class="kos-user-name" id="userName">User</span>
+        </span>
+        <a class="kos-button kos-button-small d-none" href="portal.html" id="linkPortal">Portal Saya <i class="fas fa-arrow-right"></i></a>
+        <button type="button" class="kos-button kos-button-small kos-button-ghost d-none" id="btnLogoutPublic" title="Keluar">
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+        <button type="button" class="kos-burger" id="btnMobileMenu" aria-label="Buka menu navigasi">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+    <nav class="kos-mobile-menu" id="mobileMenu" aria-label="Navigasi seluler">
+      <a href="#unit">Unit Tersedia</a>
+      <a href="#fitur">Keunggulan</a>
+      <a href="#cara-kerja">Cara Sewa</a>
+      <a href="#faq">FAQ</a>
+      <a href="login.html" id="mobileMasuk">Masuk ke Akun</a>
+      <a href="register.html" id="mobileDaftar">Buat Akun Baru</a>
+      <a href="portal.html" id="mobilePortal" class="d-none">Portal Saya</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="eco-hero">
+      <div class="eco-hero-inner">
+        <div class="eco-hero-copy">
+          <div class="eco-chip"><span><i class="fas fa-home"></i></span> Kos &amp; Kontrakan Siap Huni</div>
+          <h1>Temukan Hunian<br>Nyaman dengan Mudah</h1>
+          <p>Pantau ketersediaan kamar kos dan rumah kontrakan secara langsung, lalu ajukan sewa dan cek pembayaran Anda di satu tempat.</p>
+          <div class="eco-hero-actions">
+            <a class="eco-btn-outline-light" href="#unit">Lihat Unit Tersedia</a>
+            <a class="eco-btn-ghost-light" href="register.html" id="heroCtaAuth"><i class="fas fa-user-plus"></i> Buat Akun Baru</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="eco-searchbar" id="ecoSearchForm" role="search">
+        <div class="eco-search-field">
+          <label class="eco-sr" for="ecoJenis">Jenis unit</label>
+          <select id="ecoJenis">
+            <option value="all">Semua jenis unit</option>
+            <option value="Kosong">Tersedia saja</option>
+            <option value="Kamar Kos">Kamar Kos</option>
+            <option value="Rumah Kontrakan">Rumah Kontrakan</option>
+          </select>
+          <span class="eco-search-sep"></span>
+          <label class="eco-sr" for="ecoKeyword">Kata kunci</label>
+          <input type="search" id="ecoKeyword" placeholder="Cari fasilitas (misal: AC, WiFi)...">
+          <span class="eco-search-icons" aria-hidden="true">
+            <i class="fas fa-user"></i>
+            <i class="fas fa-search"></i>
+          </span>
+        </div>
+        <button type="submit" class="eco-search-btn">Cari Unit</button>
+      </form>
+    </section>
+
+    <!-- WELCOME -->
+    <section class="eco-welcome">
+      <div class="eco-welcome-media">
+        <div class="eco-photo-frame">
+          <img src="img/welcome.jpg" alt="Rumah kontrakan dengan halaman hijau" loading="lazy">
+        </div>
+        <span class="eco-badge-circle"><i class="fas fa-door-open"></i><small>Siap Huni</small></span>
+        <span class="eco-leaf-circle"><i class="fas fa-leaf"></i></span>
+        <div class="kos-float-card kos-float-top">
+          <span class="kos-float-icon"><i class="fas fa-door-open"></i></span>
+          <span><small>Ketersediaan Live</small><strong id="artAvailable">Memuat unit...</strong></span>
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="kos-float-card kos-float-bottom">
+          <span class="kos-float-icon kos-float-green"><i class="fas fa-tags"></i></span>
+          <span><small>Harga Transparan</small><strong id="artMinPrice">Mulai Rp 750.000/bln</strong></span>
+          <i class="fas fa-shield-alt"></i>
+        </div>
+      </div>
+      <div class="eco-welcome-copy">
+        <h2>Selamat Datang di KosKita</h2>
+        <p>Hunian tertata rapi dengan lingkungan hijau dan nyaman. Buat akun baru dalam hitungan detik, pilih kamar kos atau rumah kontrakan favorit, lalu ajukan sewa langsung dari portal penghuni.</p>
+        <div class="eco-welcome-actions">
+          <a class="eco-btn" href="#unit"><i class="fas fa-map-marker-alt"></i> Jelajahi Unit</a>
+          <a class="eco-link" href="#cara-kerja">Cara Sewa</a>
+        </div>
+        <div class="kos-hero-stats">
+          <div class="kos-hero-stat">
+            <strong id="statTotalUnit">0 Unit</strong>
+            <span>Total properti kos &amp; kontrakan</span>
+          </div>
+          <div class="kos-hero-stat">
+            <strong id="statKosongUnit">0 Siap Huni</strong>
+            <span>Kamar &amp; rumah tersedia</span>
+          </div>
+          <div class="kos-hero-stat">
+            <strong id="statHargaMulai">Rp 0</strong>
+            <span>Tarif sewa mulai per bulan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kos-benefits">
+      <div><i class="fas fa-check-circle"></i> Ketersediaan unit real-time</div>
+      <div><i class="fas fa-check-circle"></i> Harga bulanan transparan</div>
+      <div><i class="fas fa-check-circle"></i> Pendaftaran akun cepat &amp; gratis</div>
+      <div><i class="fas fa-check-circle"></i> Riwayat pembayaran tercatat</div>
+    </section>
+
+    <!-- UNIT CATALOG -->
+    <div class="eco-unit-bg">
+      <section class="kos-section" id="unit">
+        <div class="kos-section-heading">
+          <h2>Kamar Kos &amp; Rumah Kontrakan Pilihan</h2>
+          <p>Jelajahi daftar unit yang dikelola di sistem kami. Buat akun atau login untuk langsung mengajukan sewa.</p>
+        </div>
+
+        <div class="kos-filter-bar">
+          <div class="kos-filter-pills" id="filterPills">
+            <button type="button" class="kos-pill active" data-filter="all">Semua Unit</button>
+            <button type="button" class="kos-pill" data-filter="Kosong">Tersedia Saja</button>
+            <button type="button" class="kos-pill" data-filter="Kamar Kos">Kamar Kos</button>
+            <button type="button" class="kos-pill" data-filter="Rumah Kontrakan">Rumah Kontrakan</button>
+          </div>
+          <div class="kos-search-wrap">
+            <i class="fas fa-search"></i>
+            <input type="search" id="cariUnit" class="kos-search-input" placeholder="Cari kamar atau fasilitas (misal: AC, WiFi)...">
+          </div>
+        </div>
+
+        <div class="kos-unit-grid" id="unitGrid"></div>
+      </section>
+    </div>
+
+    <section class="kos-section d-none" id="galeriFasilitasSection">
+      <div class="kos-section-heading">
+        <span class="kos-eyebrow"><span></span> Galeri Fasilitas</span>
+        <h2>Fasilitas Umum KosKita</h2>
+        <p>Lihat foto area dan fasilitas bersama yang tersedia untuk seluruh penghuni.</p>
+      </div>
+      <div class="kos-fasum-grid" id="fasilitasUmumUserGrid"></div>
+    </section>
+
+    <section class="kos-section-soft" id="fitur">
+      <div class="kos-section-inner">
+        <div class="kos-section-heading">
+          <span class="kos-eyebrow"><span></span> Kenapa Memilih KosKita</span>
+          <h2>Hunian tertata rapi,<br>pengurusan tanpa ribet.</h2>
+          <p>Dirancang agar calon penghuni dan pemilik kos saling terhubung dalam satu sistem yang jelas.</p>
+        </div>
+        <div class="kos-feature-grid">
+          <article class="kos-feature-card">
+            <span class="kos-feature-icon"><i class="fas fa-key"></i></span>
+            <h3>Status Kamar Jelas</h3>
+            <p>Lihat langsung mana kamar kos atau kontrakan yang kosong, terisi, maupun sedang dalam perawatan.</p>
+          </article>
+          <article class="kos-feature-card">
+            <span class="kos-feature-icon kos-icon-blue"><i class="fas fa-user-check"></i></span>
+            <h3>Akun &amp; Portal Penghuni</h3>
+            <p>Cukup buat akun sekali, lalu Anda bisa mengajukan sewa, memantau persetujuan, dan memperbarui profil.</p>
+          </article>
+          <article class="kos-feature-card">
+            <span class="kos-feature-icon kos-icon-yellow"><i class="fas fa-file-invoice-dollar"></i></span>
+            <h3>Riwayat Sewa Tercatat</h3>
+            <p>Pembayaran bulanan lewat transfer, tunai, maupun e-wallet terekam rapi dan transparan untuk Anda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="kos-section" id="cara-kerja">
+      <div class="kos-section-heading">
+        <span class="kos-eyebrow"><span></span> Cara Mulai</span>
+        <h2>Empat langkah mudah mulai ngekos</h2>
+        <p>Proses cepat dari membuat akun hingga menempati kamar pilihan Anda.</p>
+      </div>
+      <div class="kos-steps-grid">
+        <article class="kos-step-card">
+          <span class="kos-step-num">1</span>
+          <h3>Buat Akun Baru</h3>
+          <p>Isi nama, email, nomor WhatsApp, dan password minimal 6 karakter pada halaman daftar.</p>
+        </article>
+        <article class="kos-step-card">
+          <span class="kos-step-num">2</span>
+          <h3>Login ke Akun</h3>
+          <p>Masuk menggunakan email dan password Anda untuk mengakses Portal Penghuni.</p>
+        </article>
+        <article class="kos-step-card">
+          <span class="kos-step-num">3</span>
+          <h3>Ajukan Sewa Unit</h3>
+          <p>Pilih kamar kos atau rumah kontrakan yang tersedia lalu kirim tanggal masuk &amp; durasi sewa.</p>
+        </article>
+        <article class="kos-step-card">
+          <span class="kos-step-num">4</span>
+          <h3>Pantau Status &amp; Tagihan</h3>
+          <p>Setelah disetujui pengelola, cek informasi unit dan riwayat pembayaran Anda kapan saja.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="kos-section-soft" id="faq">
+      <div class="kos-section-inner">
+        <div class="kos-section-heading">
+          <span class="kos-eyebrow"><span></span> Pertanyaan Umum</span>
+          <h2>Yang sering ditanyakan</h2>
+          <p>Jawaban singkat seputar pendaftaran akun dan penyewaan unit di KosKita.</p>
+        </div>
+        <div class="kos-faq-list" id="faqList">
+          <div class="kos-faq-item open">
+            <button type="button" class="kos-faq-btn">Bagaimana cara membuat akun dan masuk sebagai user?<i class="fas fa-chevron-down"></i></button>
+            <div class="kos-faq-panel">Klik tombol <strong>Daftar Akun</strong> di pojok kanan atas, lengkapi nama, email, nomor HP, dan password (minimal 6 karakter). Setelah akun terbuat, Anda dapat langsung masuk melalui halaman <strong>Masuk</strong> untuk mengakses Portal Saya.</div>
+          </div>
+          <div class="kos-faq-item">
+            <button type="button" class="kos-faq-btn">Apakah saya bisa melihat kamar yang masih kosong sebelum mendaftar?<i class="fas fa-chevron-down"></i></button>
+            <div class="kos-faq-panel">Tentu. Bagian <strong>Kamar Kos &amp; Rumah Kontrakan</strong> di atas menampilkan seluruh unit beserta status, fasilitas, dan harga per bulan secara langsung tanpa harus login terlebih dahulu.</div>
+          </div>
+          <div class="kos-faq-item">
+            <button type="button" class="kos-faq-btn">Metode pembayaran apa saja yang tersedia untuk sewa bulanan?<i class="fas fa-chevron-down"></i></button>
+            <div class="kos-faq-panel">Pembayaran sewa bulanan mendukung metode <strong>Transfer Bank</strong>, <strong>Tunai</strong>, dan <strong>E-Wallet</strong>, dan seluruh riwayat pembayaran tercatat di aplikasi.</div>
+          </div>
+          <div class="kos-faq-item">
+            <button type="button" class="kos-faq-btn">Apakah pemilik atau admin kos juga login di halaman yang sama?<i class="fas fa-chevron-down"></i></button>
+            <div class="kos-faq-panel">Ya. Halaman <strong>Masuk</strong> akan mengarahkan akun User/Penghuni ke <strong>Portal Saya</strong>, sedangkan akun Admin/Pemilik otomatis masuk ke <strong>Dashboard Pengelolaan</strong>.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kos-section">
+      <div class="kos-cta">
+        <div>
+          <span class="kos-eyebrow"><span></span> Mulai Sekarang</span>
+          <h2>Siap menemukan kamar kos pilihan Anda?</h2>
+          <p>Buat akun baru sekarang untuk mengajukan sewa atau masuk bila sudah memiliki akun.</p>
+        </div>
+        <div class="kos-cta-actions" id="ctaActions">
+          <a class="kos-button kos-button-light" href="register.html">Buat Akun Gratis <i class="fas fa-arrow-right"></i></a>
+          <a class="kos-button kos-button-outline" href="login.html">Masuk Akun</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kos-footer">
+    <a class="kos-brand" href="index.html">
+      <span class="kos-brand-icon"><i class="fas fa-house-user"></i></span>
+      Kos<span>Kita</span>
+    </a>
+    <div class="kos-footer-links">
+      <a href="#unit">Daftar Unit</a>
+      <a href="register.html">Buat Akun</a>
+      <a href="login.html">Masuk</a>
+      <a href="../admin/dashboard.html">Pengelola</a>
+    </div>
+    <span>&copy; <span id="tahun"></span> KosKita &mdash; SIM Kos &amp; Kontrakan</span>
+  </footer>
+
+  <!-- Modal Detail Unit -->
+  <div class="kos-modal-backdrop" id="modalUnit" role="dialog" aria-modal="true" aria-labelledby="modalUnitTitle">
+    <div class="kos-modal kos-modal-detail">
+      <div class="kos-modal-head">
+        <h3 id="modalUnitTitle">Detail Unit</h3>
+        <button type="button" class="kos-modal-close" id="btnCloseModalUnit" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="kos-modal-body" id="modalUnitBody"></div>
+      <div class="kos-modal-foot" id="modalUnitFoot"></div>
+    </div>
+  </div>
+
+  <script src="js/landing.js"></script>
+  <script src="js/landing-eco.js"></script>
+</body>
+</html>

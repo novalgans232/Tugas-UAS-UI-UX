@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" fill="none">
+<defs>
+  <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L0,6 L9,3 z" fill="#32886E"/>
+  </marker>
+  <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L0,6 L9,3 z" fill="#007BFF"/>
+  </marker>
+</defs>
+  <rect width="1600" height="1040" fill="#FFFFFF"/>
+  <text x="60" y="56" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#15362F" text-anchor="start">KosKita — Peta Alur Prototype UI/UX (User &amp; Admin)</text>
+  <text x="60" y="84" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14.5" font-weight="400" fill="#5E706B" text-anchor="start">Referensi wiring koneksi Prototype di Figma antar 14 file SVG layar (01–14) berdasarkan aplikasi kosbr</text>
+  <rect x="50" y="114" width="1500" height="420" fill="#F7FAF8" rx="18" stroke="#DDEAE2" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="76" y="146" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="800" fill="#2C7C63" text-anchor="start">ALUR PUBLIK &amp; PORTAL USER (Plus Jakarta Sans • #32886E)</text>
+  <g id="Flow Node - Landing Page Publik">
+  <rect x="76" y="182" width="250" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="76" y="178" width="250" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="90" y="192" width="106.4" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="100" y="207" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">01 • LANDING</text>
+  <text x="90" y="236" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Landing Page Publik</text>
+  <text x="90" y="258" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">user/index.html</text>
+  </g>
+  <g id="Flow Node - Detail Unit Modal">
+  <rect x="76" y="362" width="250" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="76" y="358" width="250" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="90" y="372" width="92.0" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="100" y="387" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">02 • MODAL</text>
+  <text x="90" y="416" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Detail Unit Modal</text>
+  <text x="90" y="438" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">Modal #modalUnit</text>
+  </g>
+  <g id="Flow Node - Buat Akun (Register)">
+  <rect x="426" y="182" width="240" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="426" y="178" width="240" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="440" y="192" width="84.8" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="450" y="207" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">04 • AUTH</text>
+  <text x="440" y="236" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Buat Akun (Register)</text>
+  <text x="440" y="258" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">user/register.html</text>
+  </g>
+  <g id="Flow Node - Masuk Akun (Login)">
+  <rect x="426" y="362" width="240" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="426" y="358" width="240" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="440" y="372" width="84.8" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="450" y="387" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">03 • AUTH</text>
+  <text x="440" y="416" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Masuk Akun (Login)</text>
+  <text x="440" y="438" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">user/login.html</text>
+  </g>
+  <g id="Flow Node - Katalog &amp; Ajukan Sewa">
+  <rect x="776" y="182" width="260" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="776" y="178" width="260" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="790" y="192" width="142.4" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="800" y="207" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">05 • PORTAL TAB 1</text>
+  <text x="790" y="236" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Katalog &amp; Ajukan Sewa</text>
+  <text x="790" y="258" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">user/portal.html (Tab 1)</text>
+  </g>
+  <g id="Flow Node - Ajukan Sewa Unit">
+  <rect x="776" y="362" width="260" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="776" y="358" width="260" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="790" y="372" width="92.0" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="800" y="387" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">06 • MODAL</text>
+  <text x="790" y="416" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Ajukan Sewa Unit</text>
+  <text x="790" y="438" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">Modal #modalSewa</text>
+  </g>
+  <g id="Flow Node - Pengajuan &amp; Pembayaran">
+  <rect x="1160" y="182" width="280" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="1160" y="178" width="280" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="1174" y="192" width="142.4" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="1184" y="207" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">07 • PORTAL TAB 2</text>
+  <text x="1174" y="236" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Pengajuan &amp; Pembayaran</text>
+  <text x="1174" y="258" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">user/portal.html (Tab 2)</text>
+  </g>
+  <g id="Flow Node - Profil &amp; Password">
+  <rect x="1160" y="362" width="280" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="1160" y="358" width="280" height="104" fill="#FFFFFF" rx="14" stroke="#32886E" stroke-width="1.5"/>
+  <rect x="1174" y="372" width="142.4" height="22" fill="#EEF7F2" rx="11"/>
+  <text x="1184" y="387" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="start">08 • PORTAL TAB 3</text>
+  <text x="1174" y="416" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Profil &amp; Password</text>
+  <text x="1174" y="438" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">user/portal.html (Tab 3)</text>
+  </g>
+  <line x1="201" y1="282" x2="201" y2="350" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="155.6" y="309" width="90.8" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="201" y="322" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Klik Detail</text>
+  <line x1="326" y1="224" x2="418" y2="224" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="319.8" y="203.0" width="104.39999999999999" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="372.0" y="216.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Daftar / Sewa</text>
+  <line x1="326" y1="410" x2="418" y2="410" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="330.0" y="389.0" width="84.0" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="372.0" y="402.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Masuk Akun</text>
+  <line x1="546" y1="282" x2="546" y2="350" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="493.8" y="309" width="104.39999999999999" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="546" y="322" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Sukses Daftar</text>
+  <line x1="666" y1="396" x2="768" y2="238" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="651.6" y="287" width="124.8" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="714" y="300" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Login level=User</text>
+  <line x1="906" y1="282" x2="906" y2="350" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="860.6" y="309" width="90.8" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="906" y="322" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Ajukan Sewa</text>
+  <line x1="1036" y1="408" x2="1152" y2="246" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="1041.0" y="335" width="118.0" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="1100" y="348" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Kirim Pengajuan</text>
+  <line x1="1036" y1="224" x2="1152" y2="224" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="1048.6" y="203.0" width="90.8" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="1094.0" y="216.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Tab Riwayat</text>
+  <line x1="1300" y1="282" x2="1300" y2="350" stroke="#32886E" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <rect x="1258.0" y="309" width="84.0" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="1300" y="322" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#32886E" text-anchor="middle">Tab Profil</text>
+  <rect x="50" y="566" width="1500" height="420" fill="#F4F6F9" rx="18" stroke="#CED4DA" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="76" y="598" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="800" fill="#007BFF" text-anchor="start">ALUR PENGELOLA / ADMINLTE 3 (Source Sans Pro • #007BFF &amp; #343A40)</text>
+  <g id="Flow Node - Dashboard Admin">
+  <rect x="426" y="640" width="260" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="426" y="636" width="260" height="104" fill="#FFFFFF" rx="14" stroke="#007BFF" stroke-width="1.5"/>
+  <rect x="440" y="650" width="128.0" height="22" fill="#E0EDFF" rx="11"/>
+  <text x="450" y="665" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="start">09 • ADMIN HOME</text>
+  <text x="440" y="694" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Dashboard Admin</text>
+  <text x="440" y="716" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">admin/dashboard.html</text>
+  </g>
+  <g id="Flow Node - Unit Kos &amp; Kontrakan">
+  <rect x="76" y="828" width="250" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="76" y="824" width="250" height="104" fill="#FFFFFF" rx="14" stroke="#007BFF" stroke-width="1.5"/>
+  <rect x="90" y="838" width="84.8" height="22" fill="#E0EDFF" rx="11"/>
+  <text x="100" y="853" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="start">10 • CRUD</text>
+  <text x="90" y="882" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Unit Kos &amp; Kontrakan</text>
+  <text x="90" y="904" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">admin/unit.html</text>
+  </g>
+  <g id="Flow Node - Data Penghuni">
+  <rect x="376" y="828" width="240" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="376" y="824" width="240" height="104" fill="#FFFFFF" rx="14" stroke="#007BFF" stroke-width="1.5"/>
+  <rect x="390" y="838" width="84.8" height="22" fill="#E0EDFF" rx="11"/>
+  <text x="400" y="853" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="start">11 • CRUD</text>
+  <text x="390" y="882" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Data Penghuni</text>
+  <text x="390" y="904" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">admin/penghuni.html</text>
+  </g>
+  <g id="Flow Node - Pembayaran Sewa">
+  <rect x="666" y="828" width="250" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="666" y="824" width="250" height="104" fill="#FFFFFF" rx="14" stroke="#007BFF" stroke-width="1.5"/>
+  <rect x="680" y="838" width="149.6" height="22" fill="#E0EDFF" rx="11"/>
+  <text x="690" y="853" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="start">12 • CRUD + EXPORT</text>
+  <text x="680" y="882" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Pembayaran Sewa</text>
+  <text x="680" y="904" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">admin/pembayaran.html</text>
+  </g>
+  <g id="Flow Node - Data Pengguna">
+  <rect x="966" y="828" width="240" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="966" y="824" width="240" height="104" fill="#FFFFFF" rx="14" stroke="#007BFF" stroke-width="1.5"/>
+  <rect x="980" y="838" width="84.8" height="22" fill="#E0EDFF" rx="11"/>
+  <text x="990" y="853" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="start">13 • CRUD</text>
+  <text x="980" y="882" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Data Pengguna</text>
+  <text x="980" y="904" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">admin/pengguna.html</text>
+  </g>
+  <g id="Flow Node - Modal Tambah / Ubah">
+  <rect x="1256" y="828" width="260" height="104" fill="#193B35" rx="14" fill-opacity="0.06"/>
+  <rect x="1256" y="824" width="260" height="104" fill="#FFFFFF" rx="14" stroke="#007BFF" stroke-width="1.5"/>
+  <rect x="1270" y="838" width="128.0" height="22" fill="#E0EDFF" rx="11"/>
+  <text x="1280" y="853" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="start">14 • MODAL FORM</text>
+  <text x="1270" y="882" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#173A32" text-anchor="start">Modal Tambah / Ubah</text>
+  <text x="1270" y="904" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="500" fill="#677671" text-anchor="start">#modalForm (AdminLTE)</text>
+  </g>
+  <line x1="546" y1="462" x2="546" y2="628" stroke="#007BFF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="446.2" y="541" width="199.6" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="546" y="554" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="middle">Login level=Admin / Pemilik</text>
+  <line x1="470" y1="740" x2="220" y2="818" stroke="#007BFF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="273.8" y="769" width="104.39999999999999" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="326" y="782" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="middle">Sidebar: Unit</text>
+  <line x1="526" y1="740" x2="496" y2="818" stroke="#007BFF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="476.8" y="769" width="70.4" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="512" y="782" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="middle">Penghuni</text>
+  <line x1="596" y1="740" x2="760" y2="818" stroke="#007BFF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="650.0" y="769" width="84.0" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="692" y="782" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="middle">Pembayaran</text>
+  <line x1="660" y1="740" x2="1050" y2="818" stroke="#007BFF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="840.8" y="765" width="70.4" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="876" y="778" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="middle">Pengguna</text>
+  <line x1="1206" y1="876" x2="1248" y2="876" stroke="#007BFF" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <rect x="1181.6" y="845" width="90.8" height="18" fill="#FFFFFF" rx="4"/>
+  <text x="1227" y="858" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#007BFF" text-anchor="middle">Tambah/Ubah</text>
+  <rect x="780" y="646" width="720" height="84" fill="#FFFFFF" rx="12" stroke="#17A2B8" stroke-width="1"/>
+  <text x="802" y="676" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1F2D3D" text-anchor="start">Sinkronisasi Persetujuan Pengajuan Sewa (Admin Dashboard → Portal User):</text>
+  <text x="802" y="700" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#495057" text-anchor="start">• Setujui di Dashboard → tambah data Penghuni Aktif → Unit otomatis Terisi → tampil di Tab 2 Portal User</text>
+  <text x="802" y="718" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#495057" text-anchor="start">• Logout di Admin / Portal kembali ke layar 03 Login atau 01 Landing Page</text>
+</svg>

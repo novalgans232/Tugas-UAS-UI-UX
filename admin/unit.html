@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Unit Kos &amp; Kontrakan | SIM Kos &amp; Kontrakan</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+  <link rel="stylesheet" href="../plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="../plugins/datatables-bs4/css/dataTables.bootstrap4.min.css">
+  <link rel="stylesheet" href="../plugins/datatables-responsive/css/responsive.bootstrap4.min.css">
+  <link rel="stylesheet" href="../plugins/datatables-buttons/css/buttons.bootstrap4.min.css">
+  <link rel="stylesheet" href="../plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+  <link rel="stylesheet" href="../dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="../css/kos.css">
+  <script src="../js/app.js"></script>
+</head>
+<body class="hold-transition sidebar-mini layout-fixed" data-page="unit">
+<div class="wrapper">
+  <div class="content-wrapper mt-3">
+    <div class="content">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg">
+            <div class="card">
+              <div class="card-header kos-head"><h5 class="m-0">Data Unit Kos &amp; Kontrakan</h5></div>
+              <div class="card-body">
+                <button type="button" id="btnTambah" class="btn btn-sm btn-primary mb-3"><i class="fa fa-plus"></i> Input Data Unit</button>
+                <table class="table table-bordered table-striped table-hover" id="tabel" style="width:100%"></table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header kos-head d-flex align-items-center justify-content-between flex-wrap">
+                <h5 class="m-0"><i class="fas fa-images mr-1"></i> Galeri Foto Fasilitas Umum</h5>
+                <button type="button" id="btnTambahFasUmum" class="btn btn-sm btn-primary mt-1 mt-sm-0">
+                  <i class="fa fa-plus"></i> Tambah Foto Fasilitas Umum
+                </button>
+              </div>
+              <div class="card-body">
+                <p class="text-muted small mb-3">Tambahkan atau ubah foto fasilitas bersama (misalnya: Parkiran, Dapur Bersama, Ruang Tamu, Area WiFi, CCTV) agar tampil di halaman user.</p>
+                <div class="row" id="fasilitasUmumGrid"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Form tambah / ubah -->
+<div class="modal fade" id="modalForm" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static">
+  <div class="modal-dialog modal-lg" role="document">
+    <form class="modal-content" id="formData" autocomplete="off">
+      <div class="modal-header bg-primary">
+        <h5 class="modal-title" id="modalJudul"></h5>
+        <button type="button" class="close text-white" data-dismiss="modal" aria-label="Tutup"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="modal-body" id="formBody"></div>
+      <div class="modal-footer justify-content-start">
+        <button type="submit" class="btn btn-sm btn-success"><i class="fa fa-save"></i> Simpan</button>
+        <button type="reset" class="btn btn-sm btn-warning"><i class="fa fa-sync-alt"></i> Reset</button>
+        <button type="button" class="btn btn-sm btn-danger" data-dismiss="modal"><i class="fa fa-reply-all"></i> Kembali</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal kelola foto unit & fasilitas (akses cepat dari tabel) -->
+<div class="modal fade" id="modalFotoUnit" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static">
+  <div class="modal-dialog modal-lg" role="document">
+    <form class="modal-content" id="formFotoUnit" autocomplete="off">
+      <div class="modal-header bg-info">
+        <h5 class="modal-title" id="modalFotoUnitJudul"><i class="fas fa-camera mr-1"></i> Kelola Foto Unit &amp; Fasilitas</h5>
+        <button type="button" class="close text-white" data-dismiss="modal" aria-label="Tutup"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="modal-body" id="fotoUnitBody"></div>
+      <div class="modal-footer justify-content-start">
+        <button type="submit" class="btn btn-sm btn-success"><i class="fa fa-save"></i> Simpan Gambar</button>
+        <button type="button" class="btn btn-sm btn-secondary" data-dismiss="modal"><i class="fa fa-times"></i> Tutup</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal sesuaikan detail lengkap unit (akses cepat dari tabel) -->
+<div class="modal fade" id="modalDetailUnitAdmin" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static">
+  <div class="modal-dialog modal-lg" role="document">
+    <form class="modal-content" id="formDetailUnitAdmin" autocomplete="off">
+      <div class="modal-header bg-teal">
+        <h5 class="modal-title" id="modalDetailAdminJudul"><i class="fas fa-sliders-h mr-1"></i> Sesuaikan Detail Unit</h5>
+        <button type="button" class="close text-white" data-dismiss="modal" aria-label="Tutup"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="modal-body">
+        <p class="text-muted small mb-3">Informasi di bawah ini tampil saat user menekan tombol <strong>Detail</strong> pada halaman beranda maupun Portal Saya.</p>
+        <div class="row">
+          <div class="form-group col-md-12">
+            <label for="du_deskripsi">DESKRIPSI UNIT</label>
+            <textarea class="form-control" id="du_deskripsi" rows="2" placeholder="Jelaskan suasana kamar/rumah, pencahayaan, dan kenyamanannya"></textarea>
+          </div>
+          <div class="form-group col-md-8">
+            <label for="du_lokasi">LOKASI / POSISI UNIT</label>
+            <input type="text" class="form-control" id="du_lokasi" placeholder="Contoh: Blok B - Lantai 2, dekat area parkir">
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_tipePenghuni">PERUNTUKAN</label>
+            <select class="form-control" id="du_tipePenghuni">
+              <option value="Campur">Campur</option>
+              <option value="Putra">Putra</option>
+              <option value="Putri">Putri</option>
+              <option value="Keluarga">Keluarga</option>
+            </select>
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_ukuran">UKURAN / LUAS</label>
+            <input type="text" class="form-control" id="du_ukuran" placeholder="Contoh: 3,5 x 4 m / Tipe 45 m²">
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_lantai">LANTAI</label>
+            <input type="text" class="form-control" id="du_lantai" placeholder="Contoh: Lantai 1 / 1 Lantai">
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_kapasitas">KAPASITAS PENGHUNI</label>
+            <input type="text" class="form-control" id="du_kapasitas" placeholder="Contoh: 1 - 2 Orang">
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_listrik">LISTRIK &amp; AIR</label>
+            <input type="text" class="form-control" id="du_listrik" placeholder="Contoh: Token prabayar (air termasuk)">
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_deposit">DEPOSIT / JAMINAN</label>
+            <input type="text" class="form-control" id="du_deposit" placeholder="Contoh: Rp 0 (Tanpa deposit)">
+          </div>
+          <div class="form-group col-md-4">
+            <label for="du_minSewa">MINIMAL SEWA</label>
+            <input type="text" class="form-control" id="du_minSewa" placeholder="Contoh: 1 Bulan / 3 Bulan">
+          </div>
+          <div class="form-group col-md-6">
+            <label for="du_kontakWa">NO. WHATSAPP PENGELOLA</label>
+            <input type="tel" class="form-control" id="du_kontakWa" placeholder="Contoh: 081200000002 (kosongkan jika disembunyikan)">
+          </div>
+          <div class="form-group col-md-6">
+            <label for="du_catatan">CATATAN TAMBAHAN</label>
+            <input type="text" class="form-control" id="du_catatan" placeholder="Contoh: Bebas banjir, dekat minimarket 24 jam">
+          </div>
+          <div class="form-group col-md-12 mb-0">
+            <label for="du_peraturan">PERATURAN &amp; KETENTUAN UNIT</label>
+            <textarea class="form-control" id="du_peraturan" rows="3" placeholder="Tulis 1 aturan per baris, misal:&#10;Jam tamu maksimal pukul 22.00&#10;Dilarang merokok di dalam kamar"></textarea>
+            <small class="form-text text-muted">Pisahkan setiap aturan dengan baris baru (Enter) atau tanda titik koma (;).</small>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer justify-content-start">
+        <button type="submit" class="btn btn-sm btn-success"><i class="fa fa-save"></i> Simpan Detail</button>
+        <button type="button" class="btn btn-sm btn-secondary" data-dismiss="modal"><i class="fa fa-times"></i> Tutup</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal tambah / ubah foto fasilitas umum -->
+<div class="modal fade" id="modalFasUmum" tabindex="-1" role="dialog" aria-hidden="true" data-backdrop="static">
+  <div class="modal-dialog" role="document">
+    <form class="modal-content" id="formFasUmum" autocomplete="off">
+      <div class="modal-header bg-primary">
+        <h5 class="modal-title" id="modalFasUmumJudul">Tambah Foto Fasilitas Umum</h5>
+        <button type="button" class="close text-white" data-dismiss="modal" aria-label="Tutup"><span aria-hidden="true">&times;</span></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="fuId">
+        <div class="form-group">
+          <label for="fuNama">NAMA FASILITAS</label>
+          <input type="text" class="form-control" id="fuNama" placeholder="Contoh: Parkiran Motor / Dapur Bersama / Area WiFi" required>
+        </div>
+        <div class="form-group">
+          <label for="fuDeskripsi">KETERANGAN SINGKAT</label>
+          <textarea class="form-control" id="fuDeskripsi" rows="2" placeholder="Opsional, misal: Parkiran luas beratap dengan CCTV 24 jam"></textarea>
+        </div>
+        <div class="form-group mb-0">
+          <label>GAMBAR FASILITAS</label>
+          <div class="kos-media-box">
+            <div class="kos-media-preview-wrap">
+              <img id="fuPreview" class="kos-media-preview d-none" alt="Preview fasilitas">
+              <div id="fuPlaceholder" class="kos-media-empty">
+                <i class="fas fa-image fa-2x mb-1"></i>
+                <span>Belum ada gambar dipilih</span>
+              </div>
+            </div>
+            <div class="kos-media-controls">
+              <div class="d-flex flex-wrap align-items-center" style="gap:8px">
+                <label class="btn btn-sm btn-primary mb-0" style="cursor:pointer">
+                  <i class="fas fa-upload mr-1"></i> Upload / Ganti Gambar
+                  <input type="file" id="fuFile" accept="image/*" class="d-none">
+                </label>
+                <button type="button" class="btn btn-sm btn-outline-danger d-none" id="fuClear">
+                  <i class="fas fa-trash"></i> Hapus Gambar
+                </button>
+              </div>
+              <div class="input-group input-group-sm mt-2">
+                <input type="url" class="form-control" id="fuUrl" placeholder="Atau tempel URL gambar (https://...)">
+                <div class="input-group-append">
+                  <button type="button" class="btn btn-outline-secondary" id="fuApplyUrl">Pakai URL</button>
+                </div>
+              </div>
+              <small class="form-text text-muted">Gambar yang diunggah otomatis dikompres agar ringan &amp; cepat dimuat.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer justify-content-start">
+        <button type="submit" class="btn btn-sm btn-success"><i class="fa fa-save"></i> Simpan</button>
+        <button type="button" class="btn btn-sm btn-danger" data-dismiss="modal"><i class="fa fa-reply-all"></i> Kembali</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="../plugins/jquery/jquery.min.js"></script>
+<script src="../plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../plugins/datatables/jquery.dataTables.min.js"></script>
+<script src="../plugins/datatables-bs4/js/dataTables.bootstrap4.min.js"></script>
+<script src="../plugins/datatables-responsive/js/dataTables.responsive.min.js"></script>
+<script src="../plugins/datatables-responsive/js/responsive.bootstrap4.min.js"></script>
+<script src="../plugins/datatables-buttons/js/dataTables.buttons.min.js"></script>
+<script src="../plugins/datatables-buttons/js/buttons.bootstrap4.min.js"></script>
+<script src="../plugins/jszip/jszip.min.js"></script>
+<script src="../plugins/pdfmake/pdfmake.min.js"></script>
+<script src="../plugins/pdfmake/vfs_fonts.js"></script>
+<script src="../plugins/datatables-buttons/js/buttons.html5.min.js"></script>
+<script src="../plugins/datatables-buttons/js/buttons.print.min.js"></script>
+<script src="../plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+<script src="../dist/js/adminlte.min.js"></script>
+<script src="js/unit.js"></script>
+</body>
+</html>

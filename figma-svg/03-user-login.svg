@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+<defs>
+  <radialGradient id="authBg" cx="20%" cy="10%" r="85%">
+    <stop offset="0%" stop-color="#E8F4EC"/>
+    <stop offset="50%" stop-color="#F3F7F3"/>
+    <stop offset="100%" stop-color="#F8FAF8"/>
+  </radialGradient>
+</defs>
+  <rect width="1440" height="900" fill="url(#authBg)"/>
+  <g id="Brand Logo">
+  <rect x="646" y="84" width="36" height="36" fill="#32886E" rx="10"/>
+  <g transform="translate(655,93) scale(0.7500)">
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" fill="#FFFFFF"/>
+  </g>
+  <text x="692" y="109" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#193B35">Kos<tspan fill="#3A9477">Kita</tspan></text>
+  </g>
+  <g id="Login Card">
+  <rect x="485" y="158" width="470" height="560" fill="#193B35" rx="16" fill-opacity="0.08"/>
+  <rect x="485" y="144" width="470" height="560" fill="#FFFFFF" rx="16" stroke="#E4ECE6" stroke-width="1"/>
+  <g transform="translate(517,174) scale(0.5833)">
+    <path d="M19 12H5M11 6l-6 6 6 6" stroke="#677771" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="537" y="186" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#677771" text-anchor="start">Kembali ke beranda</text>
+  <rect x="517" y="208" width="46" height="46" fill="#E8F4EC" rx="12"/>
+  <g transform="translate(529,220) scale(0.9167)">
+    <rect x="5" y="3" width="12" height="18" rx="1.5" stroke="#32886E" stroke-width="2"/>
+    <circle cx="14" cy="12" r="1.2" fill="#32886E"/>
+    <path d="M3 21h18" stroke="#32886E" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="517" y="286" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#173A32" text-anchor="start">Masuk ke akun Anda</text>
+  <text x="517" y="310" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="400" fill="#6C7B75" text-anchor="start">Masuk dengan akun User untuk melihat &amp; menyewa unit, atau</text>
+  <text x="517" y="330" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="400" fill="#6C7B75" text-anchor="start">akun Pengelola untuk dashboard admin.</text>
+  <text x="517" y="366" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Email</text>
+  <rect x="517" y="375" width="406" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="402" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">raka@email.com</text>
+  <text x="517" y="444" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Password</text>
+  <rect x="517" y="453" width="406" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="480" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">••••••••</text>
+  <g transform="translate(890,466) scale(0.7083)">
+    <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6z" stroke="#6D7D77" stroke-width="2"/>
+    <circle cx="12" cy="12" r="2.8" stroke="#6D7D77" stroke-width="2"/>
+  </g>
+  <rect x="517" y="518" width="406" height="46" fill="#32886E" rx="9"/>
+  <text x="710.0" y="546.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Masuk ke Akun</text>
+  <g transform="translate(768.2,534.0) scale(0.5833)">
+    <path d="M5 12h14M13 6l6 6-6 6" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="666" y="594" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#6B7A74" text-anchor="end">Belum punya akun?</text>
+  <text x="672" y="594" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#2B7D65" text-anchor="start">Buat akun baru</text>
+  <rect x="517" y="616" width="406" height="68" fill="#F6FAF7" rx="10" stroke="#E4EDE7" stroke-width="1"/>
+  <text x="531" y="636" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#5E706A" text-anchor="start">Akun contoh cepat (pengelola):</text>
+  <rect x="531" y="648" width="114" height="24" fill="#FFFFFF" rx="12" stroke="#D2E2D8" stroke-width="1"/>
+  <text x="588" y="664" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#255D4C" text-anchor="middle">Isi Demo Admin</text>
+  <rect x="653" y="648" width="122" height="24" fill="#FFFFFF" rx="12" stroke="#D2E2D8" stroke-width="1"/>
+  <text x="714" y="664" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#255D4C" text-anchor="middle">Isi Demo Pemilik</text>
+  </g>
+  <text x="720" y="738" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#7B8882" text-anchor="middle">Kelola dan cari hunian kos dengan cara yang lebih sederhana.</text>
+</svg>

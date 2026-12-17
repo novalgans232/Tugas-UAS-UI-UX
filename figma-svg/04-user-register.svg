@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" fill="none">
+<defs>
+  <radialGradient id="authBg2" cx="20%" cy="10%" r="85%">
+    <stop offset="0%" stop-color="#E8F4EC"/>
+    <stop offset="50%" stop-color="#F3F7F3"/>
+    <stop offset="100%" stop-color="#F8FAF8"/>
+  </radialGradient>
+</defs>
+  <rect width="1440" height="1020" fill="url(#authBg2)"/>
+  <g id="Brand Logo">
+  <rect x="646" y="44" width="36" height="36" fill="#32886E" rx="10"/>
+  <g transform="translate(655,53) scale(0.7500)">
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" fill="#FFFFFF"/>
+  </g>
+  <text x="692" y="69" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#193B35">Kos<tspan fill="#3A9477">Kita</tspan></text>
+  </g>
+  <g id="Register Card">
+  <rect x="485" y="114" width="470" height="845" fill="#193B35" rx="16" fill-opacity="0.08"/>
+  <rect x="485" y="100" width="470" height="845" fill="#FFFFFF" rx="16" stroke="#E4ECE6" stroke-width="1"/>
+  <g transform="translate(517,130) scale(0.5833)">
+    <path d="M19 12H5M11 6l-6 6 6 6" stroke="#677771" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="537" y="142" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#677771" text-anchor="start">Kembali ke beranda</text>
+  <rect x="517" y="162" width="46" height="46" fill="#E8F4EC" rx="12"/>
+  <g transform="translate(529,174) scale(0.9167)">
+    <circle cx="9" cy="8" r="3.8" stroke="#32886E" stroke-width="2"/>
+    <path d="M2.5 19.5c0-3.2 2.9-5 6.5-5s6.5 1.8 6.5 5" stroke="#32886E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M19 8v6M16 11h6" stroke="#32886E" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="517" y="240" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#173A32" text-anchor="start">Buat akun baru</text>
+  <text x="517" y="264" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="400" fill="#6C7B75" text-anchor="start">Daftar gratis agar bisa login, memilih kamar kos, atau</text>
+  <text x="517" y="284" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="400" fill="#6C7B75" text-anchor="start">mengelola properti Anda.</text>
+  <text x="517" y="314" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Jenis Akun</text>
+  <rect x="517" y="323" width="198" height="56" fill="#EEF7F2" rx="9" stroke="#32886E" stroke-width="1.5"/>
+  <g transform="translate(530,335) scale(0.5833)">
+    <circle cx="12" cy="8" r="4" stroke="#1B3B33" stroke-width="2"/>
+    <path d="M4.5 20c0-3.5 3.4-5.5 7.5-5.5s7.5 2 7.5 5.5" stroke="#1B3B33" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="550" y="347" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1B3B33" text-anchor="start">User / Penghuni</text>
+  <text x="530" y="365" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#71817B" text-anchor="start">Cari unit &amp; ajukan sewa</text>
+  <rect x="725" y="323" width="198" height="56" fill="#FBFDFB" rx="9" stroke="#DBE5DE" stroke-width="1.5"/>
+  <g transform="translate(738,335) scale(0.5833)">
+    <rect x="4" y="3" width="16" height="18" rx="1.5" stroke="#1B3B33" stroke-width="2"/>
+    <path d="M9 8h2M13 8h2M9 12h2M13 12h2M10 21v-4h4v4" stroke="#1B3B33" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="758" y="347" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1B3B33" text-anchor="start">Pemilik Kos</text>
+  <text x="738" y="365" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#71817B" text-anchor="start">Kelola kamar &amp; tagihan</text>
+  <text x="517" y="405" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Nama lengkap</text>
+  <rect x="517" y="414" width="406" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="441" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">Raka Pratama</text>
+  <text x="517" y="482" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Email</text>
+  <rect x="517" y="491" width="406" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="518" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">raka@email.com</text>
+  <text x="517" y="559" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">No. HP / WhatsApp</text>
+  <rect x="517" y="568" width="197" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="595" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">081234567890</text>
+  <text x="726" y="559" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Pekerjaan / Status</text>
+  <rect x="726" y="568" width="197" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="740" y="595" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">Mahasiswa</text>
+  <text x="517" y="636" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Password</text>
+  <rect x="517" y="645" width="406" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="672" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">••••••••</text>
+  <g transform="translate(890,658) scale(0.7083)">
+    <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6z" stroke="#6D7D77" stroke-width="2"/>
+    <circle cx="12" cy="12" r="2.8" stroke="#6D7D77" stroke-width="2"/>
+  </g>
+  <rect x="517" y="696" width="406" height="5" fill="#E8EEEA" rx="2.5"/>
+  <rect x="517" y="696" width="310" height="5" fill="#32886E" rx="2.5"/>
+  <text x="517" y="716" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#6C7C76" text-anchor="start">Kekuatan password: Kuat</text>
+  <text x="517" y="744" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#364D45" text-anchor="start">Konfirmasi password</text>
+  <rect x="517" y="753" width="406" height="43" fill="#FFFFFF" rx="8" stroke="#DBE5DE" stroke-width="1"/>
+  <text x="531" y="780" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#1F3730" text-anchor="start">••••••••</text>
+  <g transform="translate(890,766) scale(0.7083)">
+    <path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6z" stroke="#6D7D77" stroke-width="2"/>
+    <circle cx="12" cy="12" r="2.8" stroke="#6D7D77" stroke-width="2"/>
+  </g>
+  <rect x="517" y="818" width="406" height="46" fill="#32886E" rx="9"/>
+  <text x="710.0" y="846.0" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Buat Akun Sekarang</text>
+  <g transform="translate(785.2,834.0) scale(0.5833)">
+    <path d="M5 12h14M13 6l6 6-6 6" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="672" y="900" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#6B7A74" text-anchor="end">Sudah punya akun?</text>
+  <text x="678" y="900" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#2B7D65" text-anchor="start">Masuk di sini</text>
+  </g>
+  <text x="720" y="976" font-family="Plus Jakarta Sans, Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#7B8882" text-anchor="middle">Data akun tersimpan di browser Anda untuk akses portal KosKita.</text>
+</svg>

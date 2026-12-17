@@ -1,0 +1,311 @@
+/* =========================================================
+   KosKita – Tema Login Minimalist Dark Glassmorphism
+   Di-scope khusus ke body.kos-auth-glass agar halaman lain
+   (register, portal, beranda, admin) tidak terpengaruh.
+   ========================================================= */
+body.kos-auth-glass {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 32px 18px;
+  color: #f4f5f2;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(36, 26, 18, .22) 0%, rgba(8, 12, 9, .82) 100%),
+    linear-gradient(180deg, rgba(6, 10, 7, .52) 0%, rgba(8, 11, 8, .38) 50%, rgba(6, 9, 6, .74) 100%),
+    url("../user/img/login-bg.jpg") center / cover no-repeat fixed,
+    url("../user/img/hero.jpg") center / cover no-repeat fixed,
+    #0c120d;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.kos-auth-glass .glass-shell {
+  width: 100%;
+  max-width: 440px;
+}
+
+/* Kartu utama: dark frosted glass dengan sudut besar & garis kaca halus */
+body.kos-auth-glass .glass-card {
+  position: relative;
+  padding: 30px 30px 28px;
+  border-radius: 34px;
+  border: 1px solid rgba(255, 255, 255, .17);
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, .11) 0%, rgba(255, 255, 255, .04) 42%, rgba(12, 13, 11, .45) 100%),
+    rgba(16, 17, 15, .52);
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+  box-shadow:
+    0 30px 75px rgba(0, 0, 0, .55),
+    inset 0 1px 0 rgba(255, 255, 255, .24),
+    inset 0 -1px 0 rgba(255, 255, 255, .06);
+}
+
+/* Baris atas: badge logo bulat di kiri + tombol pill Beranda di kanan */
+body.kos-auth-glass .glass-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+body.kos-auth-glass .glass-logo-circle {
+  display: inline-flex;
+  width: 56px;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .18);
+  background:
+    radial-gradient(circle at 30% 25%, rgba(255, 255, 255, .16), rgba(20, 22, 19, .62));
+  color: #f6f8f4;
+  font-size: 21px;
+  text-decoration: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .24), 0 8px 20px rgba(0, 0, 0, .28);
+  transition: transform .2s, border-color .2s, background .2s;
+}
+body.kos-auth-glass .glass-logo-circle:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, .34);
+  color: #fff;
+  text-decoration: none;
+}
+
+body.kos-auth-glass .glass-pill-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  background: rgba(255, 255, 255, .08);
+  color: rgba(255, 255, 255, .9);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background .18s, border-color .18s, color .18s;
+}
+body.kos-auth-glass .glass-pill-link:hover {
+  background: rgba(255, 255, 255, .16);
+  border-color: rgba(255, 255, 255, .32);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Heading minimalist */
+body.kos-auth-glass .glass-eyebrow {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+body.kos-auth-glass .glass-eyebrow strong {
+  color: #fff;
+  font-weight: 600;
+}
+body.kos-auth-glass .glass-eyebrow span {
+  color: rgba(255, 255, 255, .52);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+body.kos-auth-glass .glass-card h1 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: 31px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -.03em;
+}
+
+body.kos-auth-glass .glass-subtitle {
+  margin: 0 0 22px;
+  color: rgba(255, 255, 255, .6);
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Alert di dalam tema kaca gelap */
+body.kos-auth-glass .kos-alert {
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  backdrop-filter: blur(8px);
+}
+body.kos-auth-glass .kos-alert-danger {
+  background: rgba(220, 38, 38, .22);
+  border: 1px solid rgba(248, 113, 113, .42);
+  color: #fecaca;
+}
+body.kos-auth-glass .kos-alert-success {
+  background: rgba(22, 163, 74, .22);
+  border: 1px solid rgba(134, 239, 172, .4);
+  color: #dcfce7;
+}
+
+/* Form input minimalist kaca */
+body.kos-auth-glass .glass-field {
+  margin-bottom: 14px;
+}
+body.kos-auth-glass .glass-field label {
+  display: block;
+  margin: 0 0 6px;
+  color: rgba(255, 255, 255, .68);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .01em;
+}
+body.kos-auth-glass .kos-auth-input {
+  height: 46px;
+  padding: 0 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  background: rgba(255, 255, 255, .07);
+  color: #fff;
+  font-size: 14px;
+  transition: border-color .2s, background .2s, box-shadow .2s;
+}
+body.kos-auth-glass .kos-auth-input::placeholder {
+  color: rgba(255, 255, 255, .38);
+}
+body.kos-auth-glass .kos-auth-input:focus {
+  border-color: rgba(255, 255, 255, .44);
+  background: rgba(255, 255, 255, .12);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, .09);
+}
+/* Autofill browser agar tetap gelap & terbaca */
+body.kos-auth-glass .kos-auth-input:-webkit-autofill,
+body.kos-auth-glass .kos-auth-input:-webkit-autofill:hover,
+body.kos-auth-glass .kos-auth-input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff;
+  -webkit-box-shadow: 0 0 0 1000px rgba(26, 29, 25, .92) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+body.kos-auth-glass .kos-pw-toggle {
+  right: 8px;
+  color: rgba(255, 255, 255, .6);
+  border-radius: 9px;
+}
+body.kos-auth-glass .kos-pw-toggle:hover {
+  background: rgba(255, 255, 255, .12);
+  color: #fff;
+}
+
+/* Tag demo cepat (gaya pill kaca seperti Full-Time / Flexible Schedule) */
+body.kos-auth-glass .glass-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+body.kos-auth-glass .kos-demo-pill {
+  padding: 7px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, .16);
+  background: rgba(255, 255, 255, .07);
+  color: rgba(255, 255, 255, .86);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .18s, border-color .18s, color .18s, transform .15s;
+}
+body.kos-auth-glass .kos-demo-pill:hover {
+  background: rgba(255, 255, 255, .16);
+  border-color: rgba(255, 255, 255, .34);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Garis pemisah tipis khas desain referensi */
+body.kos-auth-glass .glass-divider {
+  height: 1px;
+  margin: 24px 0 20px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, .08) 0%, rgba(255, 255, 255, .24) 50%, rgba(255, 255, 255, .08) 100%);
+}
+
+/* Footer dalam kartu: link daftar di kiri + tombol Masuk kaca di kanan */
+body.kos-auth-glass .glass-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+body.kos-auth-glass .glass-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+body.kos-auth-glass .glass-meta span {
+  color: rgba(255, 255, 255, .52);
+  font-size: 12.5px;
+}
+body.kos-auth-glass .glass-meta a {
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity .18s;
+}
+body.kos-auth-glass .glass-meta a:hover {
+  opacity: .8;
+  text-decoration: underline;
+}
+
+body.kos-auth-glass .glass-submit {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 22px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 8px 22px rgba(0, 0, 0, .26);
+  transition: background .2s, border-color .2s, transform .18s, box-shadow .2s;
+}
+body.kos-auth-glass .glass-submit:hover {
+  background: rgba(255, 255, 255, .24);
+  border-color: rgba(255, 255, 255, .48);
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .36), 0 12px 26px rgba(0, 0, 0, .35);
+}
+body.kos-auth-glass .glass-submit:active {
+  transform: translateY(0);
+}
+
+/* Caption tipis di bawah kartu */
+body.kos-auth-glass .kos-auth-caption {
+  margin: 18px 0 0;
+  color: rgba(255, 255, 255, .52);
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: .01em;
+}
+
+@media (max-width: 480px) {
+  body.kos-auth-glass { padding: 20px 14px; }
+  body.kos-auth-glass .glass-card { padding: 24px 20px 22px; border-radius: 28px; }
+  body.kos-auth-glass .glass-card h1 { font-size: 27px; }
+  body.kos-auth-glass .glass-footer { flex-direction: column-reverse; align-items: stretch; }
+  body.kos-auth-glass .glass-meta { align-items: center; text-align: center; margin-top: 4px; }
+  body.kos-auth-glass .glass-submit { width: 100%; }
+}
